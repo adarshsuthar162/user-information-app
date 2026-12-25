@@ -1,0 +1,1 @@
+export const API_URL = 'https://5qshcuzkz3.execute-api.ap-south-1.amazonaws.com/dev';
